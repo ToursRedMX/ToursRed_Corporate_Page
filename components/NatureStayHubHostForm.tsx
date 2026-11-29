@@ -40,7 +40,7 @@ import { getTurnstileToken, resetTurnstile } from '@/components/TurnstileWidget'
 
 const formSchema = z.object({
   hostName: z.string().min(2, 'El nombre debe tener al menos 2 caracteres'),
-  hostEmail: z.string().email('Correo electrónico inválido'),
+  hostEmail: z.email('Correo electrónico inválido'),
   hostPhone: z.string().min(10, 'El teléfono debe tener al menos 10 dígitos'),
   accommodationName: z.string().min(2, 'El nombre del alojamiento es requerido'),
   accommodationType: z.string().min(1, 'Selecciona un tipo de alojamiento'),
@@ -48,7 +48,7 @@ const formSchema = z.object({
   location: z.string().min(2, 'La ubicación es requerida'),
   capacity: z.string().min(1, 'La capacidad es requerida'),
   naturalEnvironment: z.enum(['yes', 'no'], {
-    required_error: 'Por favor selecciona una opción',
+    error: 'Por favor selecciona una opción',
   }),
   socialLinks: z.string().optional(),
   googleMapsUrl: z.string().optional(),
