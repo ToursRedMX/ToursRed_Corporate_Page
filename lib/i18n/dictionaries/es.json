@@ -35,16 +35,37 @@
   },
   "home": {
     "hero": {
-      "title": "Historias que comienzan con un tour",
-      "subtitle": "Descubre experiencias únicas en México y reserva directamente con agencias locales de confianza.",
-      "ctaPrimary": "Explorar experiencias",
-      "ctaSecondary": "Únete como agencia"
+      "title": "Todo para tu viaje en una sola red",
+      "subtitle": "Red de Turismo y Agencia de Viajes Digital. Reserva tours de agencias locales de confianza o déjanos armar tu viaje a la medida, nacional o internacional.",
+      "ctaPrimary": "Explorar tours",
+      "ctaSecondary": "Cotiza tu viaje"
+    },
+    "whatWeDo": {
+      "title": "Una red, todo para tu viaje",
+      "subtitle": "Reserva, planea y complementa tu viaje con agencias, mayoristas y proveedores de confianza.",
+      "item1": {
+        "title": "Marketplace de tours",
+        "description": "Descubre y reserva tours y experiencias de agencias y operadoras locales verificadas."
+      },
+      "item2": {
+        "title": "Viajes a la medida",
+        "description": "Itinerarios, paquetes nacionales e internacionales, vuelos, hoteles y cruceros, reservados con mayoristas y proveedores de confianza."
+      },
+      "item3": {
+        "title": "Complementos para tu viaje",
+        "description": "Seguro de viaje, eSIM, renta de auto y cotización de transporte, en un solo lugar."
+      },
+      "item4": {
+        "title": "Consultoría para agencias",
+        "description": "Te ayudamos a formalizar tu agencia: RNT, alta como SAS, registro de marca ante el IMPI, página web y desarrollos a la medida."
+      },
+      "disclaimer": "ToursRed es intermediario: facilita tu reserva con los mejores proveedores. Cada servicio es operado por quien lo presta."
     },
     "whyUs": {
       "title": "¿Por qué ToursRed?",
       "feature1": {
-        "title": "Tours y Experiencias Verificadas",
-        "description": "Cada tour y experiencia publicada proviene de agencias y operadores validados, y es revisado para asegurar información clara, condiciones transparentes y calidad en el servicio."
+        "title": "Tours y proveedores verificados",
+        "description": "Trabajamos con agencias, operadores y mayoristas formalmente establecidos, y revisamos que la información y las condiciones sean claras."
       },
       "feature2": {
         "title": "Soporte al Viajero",
@@ -57,10 +78,8 @@
     },
     "forTravelers": {
       "title": "Para Viajeros",
-      "subtitle": "Descubre experiencias auténticas en México, ofrecidas por agencias y guías locales, con procesos de reserva claros y seguros.",
-      "badge": "+10,000",
-      "badgeText": "Viajeros felices",
-      "benefit1": "Acceso a Tours y experiencias en todo México",
+      "subtitle": "Descubre experiencias auténticas en México, ofrecidas por agencias y guías locales, y recibe ayuda para armar el resto de tu viaje, con procesos de reserva claros y seguros.",
+      "benefit1": "Tours y experiencias en todo México, y viajes a la medida nacionales e internacionales",
       "benefit2": "Reservas fáciles y seguras",
       "benefit3": "Agencias y guías locales",
       "benefit4": "Políticas de cancelación claras, definidas desde el inicio"
@@ -68,56 +87,90 @@
     "forAgencies": {
       "title": "Para Agencias",
       "subtitle": "Forma parte de ToursRed y llega a más viajeros sin complicaciones.",
-      "badge": "+500",
-      "badgeText": "Agencias aliadas",
       "benefit1": "Publica gratis y sin costos fijos. Solo cobramos comisión por cada reserva finalizada.",
       "benefit2": "Panel de gestión sencillo para administrar experiencias, reservas y pagos.",
       "benefit3": "Acompañamiento y capacitación para ayudarte a vender más en línea.",
       "benefit4": "Promoción y visibilidad de tus experiencias dentro de ToursRed.",
+      "benefit5": "Consultoría para formalizar y hacer crecer tu agencia: RNT, alta como SAS, registro de marca ante el IMPI, página web y desarrollos a la medida.",
       "cta": "Quiero ser agencia aliada"
     },
     "trust": {
       "title": "Confía en ToursRed",
       "subtitle": "Tu viaje respaldado por una empresa formalmente registrada y reconocida por organismos turísticos oficiales",
-      "item1": { "title": "Empresa legalmente constituida en México", "description": "Sociedad registrada y operando conforme a la legislación mexicana." },
-      "item2": { "title": "Registro Nacional de Turismo (RNT)", "description": "Inscritos ante SECTUR como prestador de servicios turísticos." },
-      "item3": { "title": "Cédula Turística de la Ciudad de México", "description": "Autorizados por la Secretaría de Turismo de la CDMX." },
-      "item4": { "title": "Afiliados a AMAV y FEMATUR", "description": "Miembros y socios activos de la Asociación Mexicana de Agencias de Viajes y de la Federación Mexicana de Asociaciones Turísticas." },
-      "item5": { "title": "Marca registrada ante el IMPI", "description": "ToursRed es una marca protegida legalmente en México." },
-      "item6": { "title": "Pagos seguros y protegidos", "description": "Procesamiento mediante plataformas certificadas." }
+      "item1": {
+        "title": "Empresa legalmente constituida en México",
+        "description": "Sociedad registrada y operando conforme a la legislación mexicana."
+      },
+      "item2": {
+        "title": "Registro Nacional de Turismo (RNT)",
+        "description": "Inscritos ante SECTUR como prestador de servicios turísticos."
+      },
+      "item3": {
+        "title": "Cédula Turística de la Ciudad de México",
+        "description": "Autorizados por la Secretaría de Turismo de la CDMX."
+      },
+      "item4": {
+        "title": "Afiliados a AMAV y FEMATUR",
+        "description": "Miembros y socios activos de la Asociación Mexicana de Agencias de Viajes y de la Federación Mexicana de Asociaciones Turísticas."
+      },
+      "item5": {
+        "title": "Marca registrada ante el IMPI",
+        "description": "ToursRed es una marca protegida legalmente en México."
+      },
+      "item6": {
+        "title": "Pagos seguros y protegidos",
+        "description": "Procesamiento mediante plataformas certificadas."
+      }
     },
     "cta": {
-      "title": "¿Listo para comenzar tu historia?",
-      "ctaPrimary": "Explorar experiencias",
-      "ctaSecondary": "Quiero Ser Agencia Aliada"
+      "title": "¿Listo para tu próximo viaje?",
+      "ctaPrimary": "Explorar tours",
+      "ctaSecondary": "Cotiza tu viaje"
+    }
+  },
+  "ecosystem": {
+    "title": "Nuestro ecosistema",
+    "subtitle": "Más plataformas para viajar mejor",
+    "status": "En desarrollo",
+    "natureStayRed": {
+      "name": "Nature Stay Red",
+      "description": "Marketplace de alojamientos naturales: campings, glampings, cabañas y más."
+    },
+    "routesRed": {
+      "name": "Routes Red",
+      "description": "Plataforma donde empresas de transporte ofrecen sus servicios, con venta de boletos de transportes alternos y shuttles en los principales aeropuertos."
+    },
+    "foodsRed": {
+      "name": "Foods Red",
+      "description": "Reserva experiencias gastronómicas y mesas en los mejores restaurantes del país, consulta el menú y pide con anticipación para que todo esté listo a tu llegada."
     }
   },
   "about": {
     "hero": {
       "title": "Quiénes Somos",
-      "subtitle": "En ToursRed conectamos viajeros con experiencias reales, creadas por agencias locales"
+      "subtitle": "En ToursRed conectamos viajeros con experiencias y servicios de viaje de agencias locales, mayoristas y proveedores de confianza"
     },
     "whatIs": {
       "title": "¿Qué es ToursRed?",
-      "description": "ToursRed es una plataforma mexicana que conecta viajeros con agencias locales para descubrir y reservar experiencias auténticas en todo México.\n\nToursRed no opera directamente los tours.\nLas experiencias publicadas son creadas y operadas por agencias aliadas, mientras ToursRed facilita el proceso de búsqueda, reserva y contacto de forma sencilla y segura.\n\nNuestro objetivo es impulsar el turismo local, brindando a las agencias una vitrina digital para crecer y a los viajeros una forma confiable de descubrir nuevas experiencias.",
+      "description": "ToursRed es una red de turismo y agencia de viajes digital 100% mexicana. Conectamos viajeros con agencias locales, mayoristas y proveedores de confianza para que descubran, planeen y reserven su viaje en un solo lugar: tours y experiencias, viajes a la medida, seguros, eSIM, renta de autos y más.\n\nToursRed actúa como intermediario: no opera los tours ni presta directamente el servicio turístico. Cada servicio es operado y es responsabilidad de la agencia, mayorista o proveedor que lo presta, mientras ToursRed facilita la búsqueda, la reserva y el acompañamiento hasta finalizarla.\n\nAdemás, somos aliados de agencias y operadoras: les damos una vitrina digital para vender y las acompañamos para formalizarse y crecer.",
       "feature1": "Plataforma digital de intermediación",
       "feature1Description": "Conectamos viajeros y agencias a través de un sistema de reservas sencillo y transparente.",
-      "feature2": "Red de agencias y operadores validados",
+      "feature2": "Red de agencias, mayoristas y proveedores validados",
       "feature2Description": "Colaboramos con prestadores de servicios turísticos formalmente establecidos.",
       "feature3": "Empresa 100% mexicana",
       "feature3Description": "Comprometidos con el desarrollo del turismo local."
     },
     "purpose": {
       "title": "Nuestro Propósito",
-      "description": "Facilitar el acceso a experiencias auténticas en México, conectando viajeros con agencias locales y fortaleciendo el turismo regional."
+      "description": "Facilitar el acceso a experiencias y servicios de viaje, conectando viajeros con agencias, mayoristas y proveedores de confianza, y fortaleciendo el turismo regional."
     },
     "mission": {
       "title": "Nuestra Misión",
-      "description": "Conectar a viajeros con experiencias reales a través de una plataforma digital que permita a las agencias locales promocionar y vender sus tours de forma sencilla y segura."
+      "description": "Ayudar a los viajeros a descubrir, planear y reservar su viaje en un solo lugar, y dar a las agencias locales las herramientas digitales para promocionar y vender sus servicios de forma sencilla y segura."
     },
     "vision": {
       "title": "Nuestra Visión",
-      "description": "Convertirnos en la plataforma de referencia en México para descubrir y reservar experiencias turísticas locales, impulsando un ecosistema más justo y transparente."
+      "description": "Convertirnos en la red de turismo de referencia en México, con un ecosistema de plataformas que haga los viajes más simples, justos y transparentes."
     },
     "values": {
       "title": "Nuestros Valores",
@@ -144,46 +197,19 @@
     },
     "brands": {
       "title": "Nuestro Ecosistema de Marcas",
-      "subtitle": "Marcas que operamos y administramos",
+      "subtitle": "Plataformas de la red ToursRed, en desarrollo",
       "natureStayHub": {
-        "name": "Nature Stay Hub",
-        "description": "Conectamos viajeros con experiencias de hospedaje en cabañas, glamping y campings, ubicados en entornos naturales privilegiados de México.",
+        "name": "Nature Stay Red",
+        "description": "Marketplace de alojamientos naturales en México: campings, glampings, cabañas y más, en entornos naturales privilegiados.",
         "features": "Cabañas • Glamping • Camping • Ecoturismo",
-        "cta": "Descubrir Nature Stay Hub",
         "hostCta": "¿Eres anfitrión de un alojamiento natural? Te estamos buscando",
         "hostButton": "Regístralo aquí",
-        "legal": "Nature Stay Hub es una marca operada por TOURS RED GLOBAL SAS DE CV"
+        "legal": "Nature Stay Red es una marca operada por TOURS RED GLOBAL SAS DE CV"
       }
     },
     "partners": {
       "title": "Socios y Aliados Estratégicos",
-      "subtitle": "Trabajamos con los mejores operadores turísticos",
-      "disclaimer": {
-        "title": "Importante",
-        "text": "ToursRed actúa como intermediario tecnológico. Los tours y experiencias son operados directamente por nuestros socios estratégicos, quienes son responsables de la prestación del servicio turístico."
-      },
-      "megatravel": {
-        "name": "Mega Travel",
-        "description": "Líder en tours y experiencias premium en destinos mexicanos"
-      },
-      "exoticca": {
-        "name": "Exoticca",
-        "description": "Especialista en paquetes turísticos y viajes organizados"
-      }
-    },
-    "compliance": {
-      "title": "Cumplimiento y Respaldo Legal",
-      "subtitle": "Operamos con todos los permisos y registros requeridos",
-      "rnt": {
-        "title": "Registro Nacional de Turismo",
-        "description": "Registrados ante la Secretaría de Turismo de México",
-        "number": "RNT: En trámite"
-      },
-      "impi": {
-        "title": "Marca Registrada IMPI",
-        "description": "ToursRed es una marca registrada ante el Instituto Mexicano de la Propiedad Industrial",
-        "number": "Registro en proceso"
-      }
+      "subtitle": "Trabajamos con los mejores operadores turísticos"
     },
     "team": {
       "title": "Nuestro Equipo",
@@ -193,18 +219,18 @@
   "howItWorks": {
     "hero": {
       "title": "Cómo Funciona",
-      "subtitle": "Un proceso sencillo para descubrir y reservar experiencias"
+      "subtitle": "Un proceso sencillo para descubrir, planear y reservar tu viaje"
     },
     "whatWeDo": {
       "title": "Qué Hace ToursRed",
-      "subtitle": "ToursRed conecta viajeros con experiencias operadas por agencias locales formalmente registradas.",
+      "subtitle": "ToursRed conecta viajeros con experiencias y servicios operados por agencias, mayoristas y proveedores formalmente establecidos.",
       "feature1": {
         "title": "Promocionamos experiencias de agencias locales",
         "description": "Damos visibilidad a tours y experiencias creadas por agencias aliadas dentro de nuestra plataforma"
       },
       "feature2": {
-        "title": "Facilitamos el proceso de reserva",
-        "description": "Conectamos viajeros y agencias para realizar reservas de forma clara y digital."
+        "title": "Facilitamos tu reserva",
+        "description": "Armamos tu viaje a la medida y te ayudamos a finalizar tu reserva con los mejores proveedores, de forma clara y digital."
       },
       "feature3": {
         "title": "Promovemos experiencias confiables",
@@ -212,8 +238,8 @@
       }
     },
     "whatWeDont": {
-      "title": "Qué No Hace ToursRed",
-      "description": "ToursRed no opera tours directamente ni presta servicios turísticos.\n\nLas experiencias son creadas y operadas por agencias aliadas, quienes son responsables de la prestación del servicio.\n\nToursRed actúa únicamente como plataforma digital de intermediación."
+      "title": "Cómo participa ToursRed",
+      "description": "ToursRed es intermediario. No operamos tours ni prestamos directamente el servicio turístico: facilitamos tu reserva con agencias, mayoristas y proveedores, y te acompañamos hasta finalizarla.\n\nCada servicio es operado y es responsabilidad de quien lo presta."
     },
     "forTravelers": {
       "title": "Para Viajeros",
@@ -221,7 +247,7 @@
       "step1": {
         "number": "1",
         "title": "Explora",
-        "description": "Navega por cientos de experiencias únicas en todo México."
+        "description": "Navega por experiencias únicas en todo México."
       },
       "step2": {
         "number": "2",
@@ -241,6 +267,26 @@
       "banner": {
         "title": "Experiencias que transforman",
         "description": "Cada tour es una oportunidad para crear memorias inolvidables y descubrir la riqueza de México."
+      },
+      "customTrip": {
+        "title": "Viajes a la medida",
+        "subtitle": "Cuéntanos tu viaje y nosotros lo armamos",
+        "step1": {
+          "title": "Cuéntanos",
+          "description": "Comparte destino, fechas, presupuesto y número de viajeros."
+        },
+        "step2": {
+          "title": "Recibe opciones",
+          "description": "Cotizamos con mayoristas y proveedores de confianza y te presentamos alternativas."
+        },
+        "step3": {
+          "title": "Elige y reserva",
+          "description": "Tú decides y te ayudamos a finalizar tu reserva con el proveedor."
+        },
+        "step4": {
+          "title": "Viaja acompañado",
+          "description": "Te apoyamos con seguro, eSIM, transporte y renta de auto, y con soporte durante tu viaje."
+        }
       }
     },
     "forAgencies": {
@@ -1162,7 +1208,7 @@
     }
   },
   "footer": {
-    "tagline": "Experiencias auténticas creadas por agencias locales, para viajeros que buscan algo más que un tour.",
+    "tagline": "Red de Turismo y Agencia de Viajes Digital. Tours de agencias locales, viajes a la medida y servicios para tu viaje.",
     "company": "TOURS RED GLOBAL SAS DE CV",
     "rfc": "RFC: TRG250711JWA",
     "mexican": "Empresa 100% mexicana",

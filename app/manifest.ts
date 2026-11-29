@@ -2,9 +2,9 @@ import { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'ToursRed - Red de Turismo en México',
+    name: 'ToursRed - Red de Turismo y Agencia de Viajes Digital',
     short_name: 'ToursRed',
-    description: 'La red de turismo más confiable de México. Tours, experiencias y servicios para viajeros y agencias de viajes.',
+    description: 'Red de Turismo y Agencia de Viajes Digital en México. Reserva tours de agencias locales, arma tu viaje a la medida y contrata seguro, eSIM, renta de auto y más.',
     start_url: '/',
     display: 'standalone',
     background_color: '#ffffff',

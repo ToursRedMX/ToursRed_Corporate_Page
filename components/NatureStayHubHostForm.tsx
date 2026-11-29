@@ -189,7 +189,7 @@ export default function NatureStayHubHostForm({ open, onOpenChange, lang }: Natu
       }
 
       await trackTikTokIdentify(data.hostEmail, data.hostPhone);
-      trackTikTokEvent('Lead', { contents: [{ content_id: 'naturestay-host', content_type: 'product', content_name: 'NatureStay Hub Anfitrion' }], currency: 'MXN', value: 0 });
+      trackTikTokEvent('Lead', { contents: [{ content_id: 'naturestay-host', content_type: 'product', content_name: 'NatureStay Red Anfitrion' }], currency: 'MXN', value: 0 });
       form.reset();
       onOpenChange(false);
       router.push(`/${lang}/gracias`);

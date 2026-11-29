@@ -17,6 +17,7 @@ import {
 import Image from 'next/image';
 import NatureStayHubSection from '@/components/NatureStayHubSection';
 import PartnerLogosSection from '@/components/PartnerLogosSection';
+import { EcosystemSection } from '@/components/EcosystemSection';
 
 export default async function AboutPage({
   params,
@@ -264,12 +265,16 @@ export default async function AboutPage({
             name={dict.about.brands.natureStayHub.name}
             description={dict.about.brands.natureStayHub.description}
             features={dict.about.brands.natureStayHub.features}
-            cta={dict.about.brands.natureStayHub.cta}
+            statusLabel={dict.ecosystem.status}
             hostCta={dict.about.brands.natureStayHub.hostCta}
             hostButton={dict.about.brands.natureStayHub.hostButton}
             legal={dict.about.brands.natureStayHub.legal}
             lang={lang as Locale}
           />
+
+          <div className="mt-12">
+            <EcosystemSection ecosystem={dict.ecosystem} brands={['routesRed', 'foodsRed']} />
+          </div>
         </div>
       </section>
 

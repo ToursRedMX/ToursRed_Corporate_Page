@@ -184,6 +184,34 @@ export default async function HowItWorksPage({
             </div>
           </div>
 
+          <div className="text-center mb-12">
+            <h3 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+              {dict.howItWorks.forTravelers.customTrip.title}
+            </h3>
+            <p className="text-lg text-slate-600">
+              {dict.howItWorks.forTravelers.customTrip.subtitle}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+            {[
+              dict.howItWorks.forTravelers.customTrip.step1,
+              dict.howItWorks.forTravelers.customTrip.step2,
+              dict.howItWorks.forTravelers.customTrip.step3,
+              dict.howItWorks.forTravelers.customTrip.step4,
+            ].map((step, index) => (
+              <div key={index} className="text-center">
+                <div className="flex justify-center mb-6">
+                  <div className="w-20 h-20 rounded-full bg-teal-600 flex items-center justify-center shadow-lg">
+                    <span className="text-3xl font-bold text-white">{index + 1}</span>
+                  </div>
+                </div>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">{step.title}</h3>
+                <p className="text-slate-600 leading-relaxed">{step.description}</p>
+              </div>
+            ))}
+          </div>
+
           <div className="relative rounded-3xl overflow-hidden shadow-2xl">
             <div className="absolute inset-0">
               <Image

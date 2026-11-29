@@ -6,14 +6,13 @@ import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { ExternalLink } from 'lucide-react';
 import NatureStayHubHostForm from './NatureStayHubHostForm';
 
 interface NatureStayHubSectionProps {
   name: string;
   description: string;
   features: string;
-  cta: string;
+  statusLabel: string;
   hostCta: string;
   hostButton: string;
   legal: string;
@@ -24,7 +23,7 @@ export default function NatureStayHubSection({
   name,
   description,
   features,
-  cta,
+  statusLabel,
   hostCta,
   hostButton,
   legal,
@@ -39,13 +38,18 @@ export default function NatureStayHubSection({
           <div className="relative h-64 lg:h-auto">
             <Image
               src="https://images.pexels.com/photos/2398220/pexels-photo-2398220.jpeg?auto=compress&cs=tinysrgb&w=800"
-              alt="Nature Stay Hub"
+              alt="Nature Stay Red"
               fill
               className="object-cover"
             />
           </div>
           <CardContent className="p-8 lg:p-10 bg-linear-to-br from-teal-600 to-teal-700 text-white flex flex-col">
-            <h3 className="text-3xl font-bold mb-4">{name}</h3>
+            <div className="flex flex-wrap items-center gap-3 mb-4">
+              <h3 className="text-3xl font-bold">{name}</h3>
+              <Badge className="bg-amber-400 text-slate-900 hover:bg-amber-400">
+                {statusLabel}
+              </Badge>
+            </div>
             <p className="text-teal-100 leading-relaxed mb-6">{description}</p>
             <div className="flex flex-wrap gap-2 mb-6">
               {features.split(' • ').map((feature, index) => (
@@ -58,19 +62,6 @@ export default function NatureStayHubSection({
                 </Badge>
               ))}
             </div>
-            <Button
-              asChild
-              className="bg-white text-teal-700 hover:bg-teal-50 mb-6"
-            >
-              <a
-                href="https://naturestayhub.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {cta}
-                <ExternalLink className="ml-2 h-4 w-4" />
-              </a>
-            </Button>
             <div className="bg-white/10 p-4 rounded-lg mb-4">
               <p className="text-white text-center font-medium mb-3">
                 {hostCta}
