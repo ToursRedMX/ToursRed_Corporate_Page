@@ -3,8 +3,12 @@ updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 10
+      # Quincenal: los dias 1 y 15 de cada mes (hora CDMX).
+      interval: "cron"
+      cronjob: "0 8 1,15 * *"
+      timezone: "America/Mexico_City"
+    # Sin tope practico: con 10 PR abiertos Dependabot dejaba de abrir nuevos.
+    open-pull-requests-limit: 99
     groups:
       # react y react-dom comparten peer dependency: subir uno sin el otro
       # produce un PR que ni siquiera instala (npm ci falla con ERESOLVE).
@@ -15,7 +19,7 @@ updates:
           - "@types/react"
           - "@types/react-dom"
       # next, @next/* y eslint-config-next van fijados a la MISMA version
-      # exacta (16.3.2) en package.json; subir uno solo deja el arbol roto.
+      # exacta (misma version) en package.json; subir uno solo deja el arbol roto.
       nextjs:
         patterns:
           - "next"
@@ -27,9 +31,14 @@ updates:
         patterns:
           - "@radix-ui/*"
     ignore:
-      # El proyecto usa tailwind.config.ts de la v3; la v4 cambia por
-      # completo la configuracion y requiere una migracion planeada.
-      - dependency-name: "tailwindcss"
+      # TypeScript 7 (compilador nativo) aun no es compatible con
+      # typescript-eslint (peer typescript <6.1.0, via eslint-config-next).
+      # Revisar cuando typescript-eslint soporte TS 7.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+      # @types/node debe coincidir con la version de Node que usa Netlify
+      # (NODE_VERSION = "24" en netlify.toml), no con la ultima disponible.
+      - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
   # Mantiene al día las versiones de las acciones de .github/workflows.
   - package-ecosystem: "github-actions"
