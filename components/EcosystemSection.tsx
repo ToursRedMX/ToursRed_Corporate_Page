@@ -9,7 +9,7 @@ type EcosystemBrand = {
   description: string;
 };
 
-type LiveBrand = EcosystemBrand & { cta: string; url: string };
+type LiveBrand = EcosystemBrand & { cta: string; url: string; agencyCta: string; agencyButton: string };
 
 type EcosystemDictionary = {
   status: string;

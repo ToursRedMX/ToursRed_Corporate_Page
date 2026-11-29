@@ -138,6 +138,8 @@
     "toursRed": {
       "name": "ToursRed",
       "description": "The marketplace for tours, excursions and experiences from local agencies and trusted operators: find, compare and book online.",
+      "agencyCta": "Want to register your agency?",
+      "agencyButton": "Click here to sign up",
       "cta": "Visit ToursRed",
       "url": "https://www.toursred.com.mx"
     },

@@ -18,6 +18,7 @@ import Image from 'next/image';
 import NatureStayHubSection from '@/components/NatureStayHubSection';
 import PartnerLogosSection from '@/components/PartnerLogosSection';
 import { EcosystemSection } from '@/components/EcosystemSection';
+import ToursRedFeaturedSection from '@/components/ToursRedFeaturedSection';
 
 export default async function AboutPage({
   params,
@@ -262,7 +263,15 @@ export default async function AboutPage({
           </div>
 
           <div className="mb-12">
-            <EcosystemSection ecosystem={dict.ecosystem} brands={['toursRed']} />
+            <ToursRedFeaturedSection
+              name={dict.ecosystem.toursRed.name}
+              description={dict.ecosystem.toursRed.description}
+              statusLabel={dict.ecosystem.statusLive}
+              cta={dict.ecosystem.toursRed.cta}
+              url={dict.ecosystem.toursRed.url}
+              agencyCta={dict.ecosystem.toursRed.agencyCta}
+              agencyButton={dict.ecosystem.toursRed.agencyButton}
+            />
           </div>
 
           <NatureStayHubSection
