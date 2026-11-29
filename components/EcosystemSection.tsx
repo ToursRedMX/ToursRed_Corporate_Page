@@ -1,6 +1,6 @@
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Tent, Route, UtensilsCrossed } from 'lucide-react';
+import Image from 'next/image';
 
 type EcosystemBrand = {
   name: string;
@@ -16,10 +16,10 @@ type EcosystemDictionary = {
 
 export type EcosystemBrandKey = 'natureStayRed' | 'routesRed' | 'foodsRed';
 
-const BRAND_ICONS = {
-  natureStayRed: Tent,
-  routesRed: Route,
-  foodsRed: UtensilsCrossed,
+export const BRAND_LOGOS = {
+  natureStayRed: { src: '/ecosystem/nature-stay-red.webp', width: 640, height: 527 },
+  routesRed: { src: '/ecosystem/routes-red.webp', width: 640, height: 506 },
+  foodsRed: { src: '/ecosystem/foods-red.webp', width: 640, height: 550 },
 } as const;
 
 const DEFAULT_BRANDS: EcosystemBrandKey[] = ['natureStayRed', 'routesRed', 'foodsRed'];
@@ -32,18 +32,22 @@ export function EcosystemSection({
   brands?: EcosystemBrandKey[];
 }) {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    <div className="flex flex-wrap justify-center gap-8 max-w-6xl mx-auto">
       {brands.map((key) => {
         const brand = ecosystem[key];
-        const Icon = BRAND_ICONS[key];
+        const logo = BRAND_LOGOS[key];
         return (
-          <Card key={key} className="border-0 shadow-lg bg-white">
+          <Card key={key} className="border-0 shadow-lg bg-white w-full md:w-80">
             <CardContent className="pt-8 pb-6">
               <div className="flex flex-col items-center text-center">
-                <div className="mb-6 p-4 bg-teal-100 rounded-2xl">
-                  <Icon className="h-12 w-12 text-teal-600" />
-                </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-2">{brand.name}</h3>
+                <Image
+                  src={logo.src}
+                  width={logo.width}
+                  height={logo.height}
+                  alt={`Logo ${brand.name}`}
+                  className="mb-4 h-40 w-auto object-contain"
+                />
+                <h3 className="sr-only">{brand.name}</h3>
                 <Badge className="mb-4 bg-amber-100 text-amber-800 hover:bg-amber-100">
                   {ecosystem.status}
                 </Badge>

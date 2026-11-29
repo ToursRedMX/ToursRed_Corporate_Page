@@ -35,12 +35,13 @@ export default function NatureStayHubSection({
     <>
       <Card className="border-0 shadow-2xl max-w-4xl mx-auto overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-2">
-          <div className="relative h-64 lg:h-auto">
+          <div className="relative flex items-center justify-center bg-white p-8 h-64 lg:h-auto">
             <Image
-              src="https://images.pexels.com/photos/2398220/pexels-photo-2398220.jpeg?auto=compress&cs=tinysrgb&w=800"
-              alt="Nature Stay Red"
-              fill
-              className="object-cover"
+              src="/ecosystem/nature-stay-red.webp"
+              alt="Logo Nature Stay Red"
+              width={640}
+              height={527}
+              className="h-full max-h-72 w-auto object-contain"
             />
           </div>
           <CardContent className="p-8 lg:p-10 bg-linear-to-br from-teal-600 to-teal-700 text-white flex flex-col">
