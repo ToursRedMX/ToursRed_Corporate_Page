@@ -134,6 +134,13 @@
     "title": "Our ecosystem",
     "subtitle": "More platforms to travel better",
     "status": "In development",
+    "statusLive": "Available",
+    "toursRed": {
+      "name": "ToursRed",
+      "description": "The marketplace for tours, excursions and experiences from local agencies and trusted operators: find, compare and book online.",
+      "cta": "Visit ToursRed",
+      "url": "https://www.toursred.com.mx"
+    },
     "natureStayRed": {
       "name": "Nature Stay Red",
       "description": "Marketplace of nature stays: campsites, glamping, cabins and more."

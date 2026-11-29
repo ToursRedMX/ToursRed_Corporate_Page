@@ -261,6 +261,10 @@ export default async function AboutPage({
             </p>
           </div>
 
+          <div className="mb-12">
+            <EcosystemSection ecosystem={dict.ecosystem} brands={['toursRed']} />
+          </div>
+
           <NatureStayHubSection
             name={dict.about.brands.natureStayHub.name}
             description={dict.about.brands.natureStayHub.description}
