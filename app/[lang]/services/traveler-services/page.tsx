@@ -38,7 +38,7 @@ export default async function TravelerServicesPage({
               Te ayudamos a planear mejor tu viaje
             </h2>
             <p className="text-lg text-slate-700 leading-relaxed max-w-2xl mx-auto">
-              Además de conectar viajeros con experiencias locales, en ToursRed ofrecemos servicios personalizados para quienes buscan apoyo adicional al organizar su viaje.
+              Además de conectar viajeros con experiencias locales, en ToursRed somos una agencia de viajes digital: armamos tu viaje a la medida, cotizamos vuelos, hoteles, cruceros y paquetes nacionales e internacionales, y te ayudamos con seguro de viaje, eSIM, renta de auto y transporte.
             </p>
           </div>
 
@@ -86,16 +86,16 @@ export default async function TravelerServicesPage({
                   Viajes y paquetes
                 </h3>
                 <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-                  Cotización de viajes completos a través de nuestros socios mayoristas y agencias aliadas.
+                  Cotización de viajes completos, nacionales e internacionales, a través de nuestros socios mayoristas y proveedores.
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="flex items-start space-x-2">
                     <CheckCircle className="h-4 w-4 text-green-600 shrink-0 mt-0.5" />
-                    <span className="text-slate-700">Cotización de paquetes</span>
+                    <span className="text-slate-700">Paquetes nacionales e internacionales</span>
                   </li>
                   <li className="flex items-start space-x-2">
                     <CheckCircle className="h-4 w-4 text-green-600 shrink-0 mt-0.5" />
-                    <span className="text-slate-700">Opciones de alojamiento</span>
+                    <span className="text-slate-700">Hoteles y cruceros</span>
                   </li>
                   <li className="flex items-start space-x-2">
                     <CheckCircle className="h-4 w-4 text-green-600 shrink-0 mt-0.5" />
@@ -119,7 +119,7 @@ export default async function TravelerServicesPage({
                   Cotización de transporte
                 </h3>
                 <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-                  Apoyo para traslados, vuelos o transporte terrestre con opciones disponibles.
+                  Apoyo para vuelos, traslados o transporte terrestre con opciones disponibles.
                 </p>
                 <ul className="space-y-2 text-sm">
                   <li className="flex items-start space-x-2">

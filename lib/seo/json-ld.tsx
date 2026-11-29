@@ -3,11 +3,11 @@ const SITE_URL = 'https://www.toursred.com';
 export function OrganizationJsonLd() {
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
+    '@type': ['Organization', 'TravelAgency'],
     name: 'ToursRed',
     url: SITE_URL,
     logo: `${SITE_URL}/logo_toursred_transparente.png`,
-    description: 'La red de turismo más confiable de México. Tours, experiencias y servicios para viajeros y agencias de viajes.',
+    description: 'Red de Turismo y Agencia de Viajes Digital en México. Reserva tours de agencias locales, arma tu viaje a la medida y contrata seguro, eSIM, renta de auto y más.',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Av. Homero 229-501, Polanco',
@@ -42,8 +42,8 @@ export function WebSiteJsonLd({ lang }: { lang: string }) {
     url: `${SITE_URL}/${lang}`,
     inLanguage: lang === 'es' ? 'es-MX' : 'en-US',
     description: lang === 'es'
-      ? 'La red de turismo más confiable de México. Tours, experiencias y servicios para viajeros y agencias de viajes.'
-      : 'Mexico\'s most trusted tourism network. Tours, experiences and services for travelers and travel agencies.',
+      ? 'Red de Turismo y Agencia de Viajes Digital en México. Reserva tours de agencias locales, arma tu viaje a la medida y contrata seguro, eSIM, renta de auto y más.'
+      : 'Tourism Network and Digital Travel Agency in Mexico. Book tours from local agencies, build your custom trip and add insurance, eSIM, car rental and more.',
     publisher: {
       '@type': 'Organization',
       name: 'ToursRed',

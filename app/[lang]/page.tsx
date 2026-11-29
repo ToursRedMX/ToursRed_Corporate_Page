@@ -2,9 +2,11 @@ import { Locale } from '@/lib/i18n/config';
 import { getDictionary } from '@/lib/i18n/dictionaries';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { ShieldCheck, Headphones, DollarSign, MapPin, Shield, Users, Lightbulb, Building2, Award, CircleCheck as CheckCircle2, FileCheck, Handshake, Lock } from 'lucide-react';
+import { ShieldCheck, Headphones, DollarSign, MapPin, Shield, Users, Lightbulb, Building2, Award, CircleCheck as CheckCircle2, FileCheck, Handshake, Lock, Store, Compass, Luggage, Briefcase } from 'lucide-react';
 import Link from 'next/link';
+import { AGENCY_SIGNUP_URL } from '@/lib/links';
 import Image from 'next/image';
+import { EcosystemSection } from '@/components/EcosystemSection';
 
 export default async function HomePage({
   params,
@@ -42,7 +44,7 @@ export default async function HomePage({
           <p className="text-xl md:text-2xl text-gray-200 mb-12 max-w-3xl mx-auto">
             {dict.home.hero.subtitle}
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center items-center">
             <Button
               asChild
               size="lg"
@@ -57,9 +59,18 @@ export default async function HomePage({
               size="lg"
               className="bg-white/90 backdrop-blur-xs text-slate-900 hover:bg-white border-2 border-white text-lg px-10 py-6 rounded-full shadow-xl transition-all font-semibold"
             >
-              <Link href={`/${lang}/join-agency`}>
+              <Link href={`/${lang}/services/traveler-services`}>
                 {dict.home.hero.ctaSecondary}
               </Link>
+            </Button>
+            <Button
+              asChild
+              size="lg"
+              className="bg-transparent text-white hover:bg-white/10 border-2 border-white text-lg px-10 py-6 rounded-full transition-all font-semibold"
+            >
+              <a href={AGENCY_SIGNUP_URL} target="_blank" rel="noopener noreferrer">
+                {dict.home.hero.ctaTertiary}
+              </a>
             </Button>
           </div>
         </div>
@@ -68,6 +79,103 @@ export default async function HomePage({
           <svg className="w-6 h-6 text-white" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
             <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
           </svg>
+        </div>
+      </section>
+
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              {dict.home.whatWeDo.title}
+            </h2>
+            <p className="text-lg text-slate-600 max-w-3xl mx-auto">
+              {dict.home.whatWeDo.subtitle}
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {[
+              {
+                icon: Store,
+                item: dict.home.whatWeDo.item1,
+                links: [
+                  { label: dict.home.hero.ctaPrimary, href: 'https://www.toursred.com.mx', external: true },
+                ],
+              },
+              {
+                icon: Compass,
+                item: dict.home.whatWeDo.item2,
+                links: [
+                  { label: dict.home.hero.ctaSecondary, href: `/${lang}/services/traveler-services`, external: false },
+                ],
+              },
+              {
+                icon: Luggage,
+                item: dict.home.whatWeDo.item3,
+                links: [
+                  { label: dict.nav.travelInsurance, href: `/${lang}/services/travel-insurance`, external: false },
+                  { label: dict.nav.esim, href: `/${lang}/services/esim`, external: false },
+                  { label: dict.nav.carRental, href: `/${lang}/services/rent-a-car`, external: false },
+                ],
+              },
+              {
+                icon: Briefcase,
+                item: dict.home.whatWeDo.item4,
+                links: [
+                  { label: dict.nav.servicesForAgencies, href: `/${lang}/services/agency-services`, external: false },
+                ],
+              },
+            ].map((entry, index) => (
+              <Card key={index} className="border-0 shadow-lg hover:shadow-xl transition-shadow">
+                <CardContent className="pt-8 pb-6 h-full">
+                  <div className="flex flex-col items-center text-center h-full">
+                    <div className="mb-6 p-4 bg-red-100 rounded-2xl">
+                      <entry.icon className="h-12 w-12 text-red-600" />
+                    </div>
+                    <h3 className="text-xl font-bold text-slate-900 mb-3">{entry.item.title}</h3>
+                    <p className="text-gray-600 leading-relaxed mb-6">{entry.item.description}</p>
+                    <div className="mt-auto flex flex-wrap justify-center gap-x-4 gap-y-2">
+                      {entry.links.map((link) =>
+                        link.external ? (
+                          <a
+                            key={link.href}
+                            href={link.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-red-600 hover:text-red-700 font-semibold"
+                          >
+                            {link.label}
+                          </a>
+                        ) : (
+                          <Link
+                            key={link.href}
+                            href={link.href}
+                            className="text-red-600 hover:text-red-700 font-semibold"
+                          >
+                            {link.label}
+                          </Link>
+                        )
+                      )}
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+          <p className="text-center text-sm text-slate-500 mt-10 max-w-3xl mx-auto">
+            {dict.home.whatWeDo.disclaimer}
+          </p>
+        </div>
+      </section>
+
+      <section className="py-20 bg-linear-to-br from-teal-50 to-blue-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              {dict.ecosystem.title}
+            </h2>
+            <p className="text-lg text-slate-600">{dict.ecosystem.subtitle}</p>
+          </div>
+          <EcosystemSection ecosystem={dict.ecosystem} />
         </div>
       </section>
 
@@ -191,6 +299,7 @@ export default async function HomePage({
                   { icon: Lightbulb, text: dict.home.forAgencies.benefit2 },
                   { icon: Users, text: dict.home.forAgencies.benefit3 },
                   { icon: Award, text: dict.home.forAgencies.benefit4 },
+                  { icon: Briefcase, text: dict.home.forAgencies.benefit5 },
                 ].map((benefit, index) => (
                   <div
                     key={index}
@@ -209,9 +318,9 @@ export default async function HomePage({
                 size="lg"
                 className="bg-white text-slate-900 hover:bg-gray-100 text-lg px-10 py-6 rounded-full shadow-xl"
               >
-                <Link href={`/${lang}/join-agency`}>
+                <a href={AGENCY_SIGNUP_URL} target="_blank" rel="noopener noreferrer">
                   {dict.home.forAgencies.cta}
-                </Link>
+                </a>
               </Button>
             </div>
 
@@ -271,7 +380,7 @@ export default async function HomePage({
           <h2 className="text-4xl md:text-5xl font-bold mb-8">
             {dict.home.cta.title}
           </h2>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center items-center">
             <Button
               asChild
               size="lg"
@@ -286,9 +395,18 @@ export default async function HomePage({
               size="lg"
               className="bg-white/90 backdrop-blur-xs text-slate-900 hover:bg-white border-2 border-white text-lg px-10 py-6 rounded-full font-semibold"
             >
-              <Link href={`/${lang}/join-agency`}>
+              <Link href={`/${lang}/services/traveler-services`}>
                 {dict.home.cta.ctaSecondary}
               </Link>
+            </Button>
+            <Button
+              asChild
+              size="lg"
+              className="bg-transparent text-white hover:bg-white/10 border-2 border-white text-lg px-10 py-6 rounded-full font-semibold"
+            >
+              <a href={AGENCY_SIGNUP_URL} target="_blank" rel="noopener noreferrer">
+                {dict.home.cta.ctaTertiary}
+              </a>
             </Button>
           </div>
         </div>

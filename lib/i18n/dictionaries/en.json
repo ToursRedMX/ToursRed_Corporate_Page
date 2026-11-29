@@ -35,16 +35,38 @@
   },
   "home": {
     "hero": {
-      "title": "Stories that begin with a tour",
-      "subtitle": "Discover unique experiences in Mexico and book directly with trusted local agencies.",
-      "ctaPrimary": "Explore experiences",
-      "ctaSecondary": "Join as an agency"
+      "title": "Everything for your trip, in one network",
+      "subtitle": "Tourism Network and Digital Travel Agency. Book tours from trusted local agencies or let us build your trip to measure, domestic or international.",
+      "ctaPrimary": "Explore tours",
+      "ctaSecondary": "Get a trip quote",
+      "ctaTertiary": "Join as an agency"
+    },
+    "whatWeDo": {
+      "title": "One network, everything for your trip",
+      "subtitle": "Book, plan and complement your trip with trusted agencies, wholesalers and suppliers.",
+      "item1": {
+        "title": "Tours marketplace",
+        "description": "Discover and book tours and experiences from verified local agencies and operators."
+      },
+      "item2": {
+        "title": "Custom trips",
+        "description": "Itineraries, domestic and international packages, flights, hotels and cruises, booked with trusted wholesalers and suppliers."
+      },
+      "item3": {
+        "title": "Trip add-ons",
+        "description": "Travel insurance, eSIM, car rental and transport quotes, all in one place."
+      },
+      "item4": {
+        "title": "Consulting for agencies",
+        "description": "We help you formalize your agency: RNT, incorporation as a SAS, IMPI trademark registration, website and custom development."
+      },
+      "disclaimer": "ToursRed is an intermediary: we help you complete your booking with the best suppliers. Each service is operated by the provider that delivers it."
     },
     "whyUs": {
       "title": "Why ToursRed?",
       "feature1": {
-        "title": "Verified Tours and Experiences",
-        "description": "Every published tour and experience comes from validated agencies and operators, and is reviewed to ensure clear information, transparent conditions, and quality service."
+        "title": "Verified tours and suppliers",
+        "description": "We work with formally established agencies, operators and wholesalers, and we review that information and conditions are clear."
       },
       "feature2": {
         "title": "Traveler Support",
@@ -57,10 +79,8 @@
     },
     "forTravelers": {
       "title": "For Travelers",
-      "subtitle": "Discover authentic experiences in Mexico, offered by local agencies and guides, with clear and secure booking processes.",
-      "badge": "+10,000",
-      "badgeText": "Happy travelers",
-      "benefit1": "Access to tours and experiences throughout Mexico",
+      "subtitle": "Discover authentic experiences in Mexico offered by local agencies and guides, and get help building the rest of your trip, with clear and secure booking processes.",
+      "benefit1": "Tours and experiences across Mexico, plus custom domestic and international trips",
       "benefit2": "Easy and secure bookings",
       "benefit3": "Local agencies and guides",
       "benefit4": "Clear cancellation policies, defined from the start"
@@ -68,56 +88,100 @@
     "forAgencies": {
       "title": "For Agencies",
       "subtitle": "Join ToursRed and reach more travelers hassle-free.",
-      "badge": "+500",
-      "badgeText": "Partner agencies",
       "benefit1": "Publish for free with no fixed costs. We only charge commission on completed bookings.",
       "benefit2": "Simple management dashboard to handle experiences, bookings, and payments.",
       "benefit3": "Support and training to help you sell more online.",
       "benefit4": "Promotion and visibility for your experiences within ToursRed.",
+      "benefit5": "Consulting to formalize and grow your agency: RNT, SAS incorporation, IMPI trademark registration, website and custom development.",
       "cta": "Become a partner agency"
     },
     "trust": {
       "title": "Trust in ToursRed",
       "subtitle": "Your trip backed by a formally registered company recognized by official tourism bodies",
-      "item1": { "title": "Legally incorporated in Mexico", "description": "Company registered and operating in accordance with Mexican law." },
-      "item2": { "title": "National Tourism Registry (RNT)", "description": "Registered with SECTUR as a tourism service provider." },
-      "item3": { "title": "Mexico City Tourism Certificate", "description": "Authorized by the Mexico City Secretariat of Tourism." },
-      "item4": { "title": "AMAV & FEMATUR Members", "description": "Active members of the Mexican Association of Travel Agencies and the Mexican Federation of Tourism Associations." },
-      "item5": { "title": "Trademark registered with IMPI", "description": "ToursRed is a legally protected trademark in Mexico." },
-      "item6": { "title": "Secure & protected payments", "description": "Processing through certified payment platforms." }
+      "item1": {
+        "title": "Legally incorporated in Mexico",
+        "description": "Company registered and operating in accordance with Mexican law."
+      },
+      "item2": {
+        "title": "National Tourism Registry (RNT)",
+        "description": "Registered with SECTUR as a tourism service provider."
+      },
+      "item3": {
+        "title": "Mexico City Tourism Certificate",
+        "description": "Authorized by the Mexico City Secretariat of Tourism."
+      },
+      "item4": {
+        "title": "AMAV & FEMATUR Members",
+        "description": "Active members of the Mexican Association of Travel Agencies and the Mexican Federation of Tourism Associations."
+      },
+      "item5": {
+        "title": "Trademark registered with IMPI",
+        "description": "ToursRed is a legally protected trademark in Mexico."
+      },
+      "item6": {
+        "title": "Secure & protected payments",
+        "description": "Processing through certified payment platforms."
+      }
     },
     "cta": {
-      "title": "Ready to start your story?",
-      "ctaPrimary": "Explore experiences",
-      "ctaSecondary": "Become a Partner Agency"
+      "title": "Ready for your next trip?",
+      "ctaPrimary": "Explore tours",
+      "ctaSecondary": "Get a trip quote",
+      "ctaTertiary": "Become a partner agency"
+    }
+  },
+  "ecosystem": {
+    "title": "Our ecosystem",
+    "subtitle": "More platforms to travel better",
+    "status": "In development",
+    "statusLive": "Available",
+    "toursRed": {
+      "name": "ToursRed",
+      "description": "The marketplace for tours, excursions and experiences from local agencies and trusted operators: find, compare and book online.",
+      "agencyCta": "Want to register your agency?",
+      "agencyButton": "Click here to sign up",
+      "cta": "Visit ToursRed",
+      "url": "https://www.toursred.com.mx"
+    },
+    "natureStayRed": {
+      "name": "Nature Stay Red",
+      "description": "Marketplace of nature stays: campsites, glamping, cabins and more."
+    },
+    "routesRed": {
+      "name": "Routes Red",
+      "description": "A platform where transport companies offer their services, with ticket sales for alternative transport and shuttles at the main airports."
+    },
+    "foodsRed": {
+      "name": "Foods Red",
+      "description": "Book food experiences and tables at the best restaurants nationwide, view the menu and order ahead so everything is ready when you arrive."
     }
   },
   "about": {
     "hero": {
       "title": "About Us",
-      "subtitle": "At ToursRed we connect travelers with real experiences, created by local agencies"
+      "subtitle": "At ToursRed we connect travelers with trip experiences and services from local agencies, wholesalers and trusted suppliers"
     },
     "whatIs": {
       "title": "What is ToursRed?",
-      "description": "ToursRed is a Mexican platform that connects travelers with local agencies to discover and book authentic experiences throughout Mexico.\n\nToursRed does not directly operate tours.\nPublished experiences are created and operated by allied agencies, while ToursRed facilitates the search, booking and contact process in a simple and secure way.\n\nOur goal is to promote local tourism, providing agencies with a digital showcase to grow and travelers with a reliable way to discover new experiences.",
+      "description": "ToursRed is a 100% Mexican tourism network and digital travel agency. We connect travelers with local agencies, wholesalers and trusted suppliers so they can discover, plan and book their trip in one place: tours and experiences, custom trips, insurance, eSIM, car rental and more.\n\nToursRed acts as an intermediary: it does not operate tours or directly provide the tourism service. Each service is operated by, and is the responsibility of, the agency, wholesaler or supplier that provides it, while ToursRed facilitates search, booking and support until it is completed.\n\nWe are also a partner for agencies and operators: we give them a digital storefront to sell and support them to formalize and grow.",
       "feature1": "Digital intermediation platform",
       "feature1Description": "We connect travelers and agencies through a simple and transparent booking system.",
-      "feature2": "Network of validated agencies and operators",
+      "feature2": "Network of validated agencies, wholesalers and suppliers",
       "feature2Description": "We collaborate with formally established tourism service providers.",
       "feature3": "100% Mexican company",
       "feature3Description": "Committed to the development of local tourism."
     },
     "purpose": {
       "title": "Our Purpose",
-      "description": "Facilitate access to authentic experiences in Mexico, connecting travelers with local agencies and strengthening regional tourism."
+      "description": "To make travel experiences and services easier to access, connecting travelers with trusted agencies, wholesalers and suppliers while strengthening regional tourism."
     },
     "mission": {
       "title": "Our Mission",
-      "description": "Connect travelers with real experiences through a digital platform that enables local agencies to promote and sell their tours in a simple and secure way."
+      "description": "To help travelers discover, plan and book their trip in one place, and to give local agencies the digital tools to promote and sell their services simply and securely."
     },
     "vision": {
       "title": "Our Vision",
-      "description": "Become the reference platform in Mexico for discovering and booking local tourism experiences, promoting a fairer and more transparent ecosystem."
+      "description": "To become the leading tourism network in Mexico, with an ecosystem of platforms that makes travel simpler, fairer and more transparent."
     },
     "values": {
       "title": "Our Values",
@@ -144,46 +208,19 @@
     },
     "brands": {
       "title": "Our Brand Ecosystem",
-      "subtitle": "Brands we operate and manage",
+      "subtitle": "Platforms of the ToursRed network, in development",
       "natureStayHub": {
-        "name": "Nature Stay Hub",
-        "description": "We connect travelers with lodging experiences in cabins, glamping and camping, located in privileged natural environments of Mexico.",
+        "name": "Nature Stay Red",
+        "description": "Marketplace of nature stays in Mexico: campsites, glamping, cabins and more, in privileged natural settings.",
         "features": "Cabins • Glamping • Camping • Ecotourism",
-        "cta": "Discover Nature Stay Hub",
         "hostCta": "Are you a host of a natural accommodation? We are looking for you",
         "hostButton": "Register here",
-        "legal": "Nature Stay Hub is a brand operated by TOURS RED GLOBAL SAS DE CV"
+        "legal": "Nature Stay Red is a brand operated by TOURS RED GLOBAL SAS DE CV"
       }
     },
     "partners": {
       "title": "Strategic Partners and Allies",
-      "subtitle": "We work with the best tour operators",
-      "disclaimer": {
-        "title": "Important",
-        "text": "ToursRed acts as a technology intermediary. Tours and experiences are operated directly by our strategic partners, who are responsible for providing the tourism service."
-      },
-      "megatravel": {
-        "name": "Mega Travel",
-        "description": "Leader in premium tours and experiences in Mexican destinations"
-      },
-      "exoticca": {
-        "name": "Exoticca",
-        "description": "Specialist in tour packages and organized trips"
-      }
-    },
-    "compliance": {
-      "title": "Compliance and Legal Support",
-      "subtitle": "We operate with all required permits and registrations",
-      "rnt": {
-        "title": "National Tourism Registry",
-        "description": "Registered with Mexico's Ministry of Tourism",
-        "number": "RNT: In process"
-      },
-      "impi": {
-        "title": "IMPI Registered Trademark",
-        "description": "ToursRed is a trademark registered with the Mexican Institute of Industrial Property",
-        "number": "Registration in process"
-      }
+      "subtitle": "We work with the best tour operators"
     },
     "team": {
       "title": "Our Team",
@@ -193,18 +230,18 @@
   "howItWorks": {
     "hero": {
       "title": "How It Works",
-      "subtitle": "A simple process to discover and book experiences"
+      "subtitle": "A simple process to discover, plan and book your trip"
     },
     "whatWeDo": {
       "title": "What ToursRed Does",
-      "subtitle": "ToursRed connects travelers with experiences operated by formally registered local agencies.",
+      "subtitle": "ToursRed connects travelers with experiences and services operated by formally established agencies, wholesalers and suppliers.",
       "feature1": {
         "title": "We promote experiences from local agencies",
         "description": "We give visibility to tours and experiences created by our allied agencies on our platform"
       },
       "feature2": {
-        "title": "We facilitate the booking process",
-        "description": "We connect travelers and agencies to make bookings in a clear and digital way."
+        "title": "We make booking easy",
+        "description": "We build your trip to measure and help you complete your booking with the best suppliers, clearly and digitally."
       },
       "feature3": {
         "title": "We promote reliable experiences",
@@ -212,8 +249,8 @@
       }
     },
     "whatWeDont": {
-      "title": "What ToursRed Doesn't Do",
-      "description": "ToursRed does not operate tours directly nor provide tourism services.\n\nExperiences are created and operated by allied agencies, who are responsible for service delivery.\n\nToursRed acts solely as a digital intermediation platform."
+      "title": "How ToursRed participates",
+      "description": "ToursRed is an intermediary. We do not operate tours or directly provide the tourism service: we facilitate your booking with agencies, wholesalers and suppliers, and support you until it is completed.\n\nEach service is operated by, and is the responsibility of, whoever provides it."
     },
     "forTravelers": {
       "title": "For Travelers",
@@ -221,7 +258,7 @@
       "step1": {
         "number": "1",
         "title": "Explore",
-        "description": "Browse hundreds of unique experiences throughout Mexico."
+        "description": "Browse unique experiences across Mexico."
       },
       "step2": {
         "number": "2",
@@ -241,6 +278,26 @@
       "banner": {
         "title": "Experiences that transform",
         "description": "Every tour is an opportunity to create unforgettable memories and discover the richness of Mexico."
+      },
+      "customTrip": {
+        "title": "Custom trips",
+        "subtitle": "Tell us about your trip and we build it",
+        "step1": {
+          "title": "Tell us",
+          "description": "Share destination, dates, budget and number of travelers."
+        },
+        "step2": {
+          "title": "Get options",
+          "description": "We quote with trusted wholesalers and suppliers and present alternatives."
+        },
+        "step3": {
+          "title": "Choose and book",
+          "description": "You decide and we help you complete your booking with the supplier."
+        },
+        "step4": {
+          "title": "Travel with support",
+          "description": "We help with insurance, eSIM, transport and car rental, and support during your trip."
+        }
       }
     },
     "forAgencies": {
@@ -1162,7 +1219,7 @@
     }
   },
   "footer": {
-    "tagline": "Authentic experiences created by local agencies, for travelers seeking more than just a tour.",
+    "tagline": "Tourism Network and Digital Travel Agency. Tours from local agencies, custom trips and services for your journey.",
     "company": "TOURS RED GLOBAL SAS DE CV",
     "rfc": "Tax ID: TRG250711JWA",
     "mexican": "100% Mexican company",

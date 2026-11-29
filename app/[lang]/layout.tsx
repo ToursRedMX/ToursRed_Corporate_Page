@@ -36,10 +36,10 @@ export const dynamicParams = false;
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'ToursRed | Red de Turismo en México',
+    default: 'ToursRed | Red de Turismo y Agencia de Viajes Digital en México',
     template: '%s | ToursRed',
   },
-  description: 'La red de turismo más confiable de México. Tours, experiencias y servicios para viajeros y agencias de viajes.',
+  description: 'Red de Turismo y Agencia de Viajes Digital en México. Reserva tours de agencias locales, arma tu viaje a la medida y contrata seguro, eSIM, renta de auto y más.',
   applicationName: 'ToursRed',
   appleWebApp: {
     capable: true,
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
         url: '/logo_toursred_transparente.png',
         width: 800,
         height: 600,
-        alt: 'ToursRed - Red de Turismo en México',
+        alt: 'ToursRed - Red de Turismo y Agencia de Viajes Digital en México',
       },
     ],
   },

@@ -68,6 +68,16 @@ export default async function AgencyServicesPage({
       points: (lang as Locale) === 'es'
         ? ['Orientación sobre clases y búsqueda previa', 'Preparación de información requerida', 'Acompañamiento durante el trámite']
         : ['Guidance on classes and preliminary search', 'Preparation of required information', 'Support during the process']
+    },
+    {
+      icon: '💻',
+      title: (lang as Locale) === 'es' ? 'Desarrollos a la medida' : 'Custom development',
+      description: (lang as Locale) === 'es'
+        ? 'Desarrollamos herramientas digitales a la medida de tu agencia u operadora: sistemas, integraciones y automatizaciones que se adaptan a tu forma de trabajar.'
+        : 'We build digital tools tailored to your agency or tour operator: systems, integrations and automations that fit the way you work.',
+      points: (lang as Locale) === 'es'
+        ? ['Análisis de tus necesidades', 'Sistemas e integraciones', 'Automatización de procesos', 'Soporte y mantenimiento']
+        : ['Needs analysis', 'Systems and integrations', 'Process automation', 'Support and maintenance']
     }
   ];
 

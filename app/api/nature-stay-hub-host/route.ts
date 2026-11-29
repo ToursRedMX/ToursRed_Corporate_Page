@@ -151,7 +151,7 @@ export async function POST(request: Request) {
           <div class="container">
             <div class="header">
               <h1>Nuevo Registro de Anfitrión</h1>
-              <p>Nature Stay Hub</p>
+              <p>Nature Stay Red</p>
             </div>
             <div class="content">
               <div class="section">
@@ -219,7 +219,7 @@ export async function POST(request: Request) {
 
     console.log('[nature-stay-hub-host] Sending admin email for submission:', recordId);
     const result = await sendGenericEmail({
-      to: 'contacto@naturestayhub.com',
+      to: 'agencias@toursred.com.mx',
       subject: `Nuevo Registro de Anfitrión - ${accommodationName}`,
       html: emailHtml,
     });
@@ -314,12 +314,12 @@ export async function POST(request: Request) {
           <body>
             <div class="container">
               <div class="header">
-                <h1>Nature Stay Hub</h1>
+                <h1>Nature Stay Red</h1>
                 <p>Registro recibido</p>
               </div>
               <div class="content">
                 <p class="greeting">Hola ${escapeHtml(hostName)},</p>
-                <p>Hemos recibido tu registro como anfitrión en Nature Stay Hub. Nuestro equipo revisará tu información y se pondrá en contacto contigo pronto.</p>
+                <p>Hemos recibido tu registro como anfitrión en Nature Stay Red. Nuestro equipo revisará tu información y se pondrá en contacto contigo pronto.</p>
 
                 <div class="summary">
                   <div class="summary-title">Resumen de tu registro</div>
@@ -341,10 +341,10 @@ export async function POST(request: Request) {
                   </div>
                 </div>
 
-                <p>Si tienes alguna pregunta, no dudes en contactarnos respondiendo a este correo.</p>
+                <p>Si tienes alguna pregunta, no dudes en escribirnos a agencias@toursred.com.mx.</p>
 
                 <div class="footer">
-                  <p>Nature Stay Hub - Alojamientos naturales en México</p>
+                  <p>Nature Stay Red - Alojamientos naturales en México</p>
                   <p>Este correo fue enviado porque registraste tu alojamiento en nuestra plataforma.</p>
                 </div>
               </div>
@@ -355,7 +355,7 @@ export async function POST(request: Request) {
 
       await sendGenericEmail({
         to: hostEmail,
-        subject: `Tu registro en Nature Stay Hub ha sido recibido - ${accommodationName}`,
+        subject: `Tu registro en Nature Stay Red ha sido recibido - ${accommodationName}`,
         html: confirmationHtml,
       });
 
@@ -372,7 +372,7 @@ export async function POST(request: Request) {
       email: hostEmail,
       phone: hostPhone,
       contentId: 'naturestay-host',
-      contentName: 'NatureStay Hub Anfitrion',
+      contentName: 'NatureStay Red Anfitrion',
       ip,
       userAgent,
     });
@@ -380,7 +380,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ success: true });
   } catch (error) {
     const errorMessage = error instanceof Error ? error.message : 'Unknown error';
-    console.error('Error processing Nature Stay Hub host registration:', errorMessage, error);
+    console.error('Error processing Nature Stay Red host registration:', errorMessage, error);
     return NextResponse.json(
       { error: 'Ocurrió un error al procesar tu registro. Por favor, intenta más tarde.' },
       { status: 500 }
