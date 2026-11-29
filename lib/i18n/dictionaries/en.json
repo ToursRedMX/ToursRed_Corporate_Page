@@ -38,7 +38,8 @@
       "title": "Everything for your trip, in one network",
       "subtitle": "Tourism Network and Digital Travel Agency. Book tours from trusted local agencies or let us build your trip to measure, domestic or international.",
       "ctaPrimary": "Explore tours",
-      "ctaSecondary": "Get a trip quote"
+      "ctaSecondary": "Get a trip quote",
+      "ctaTertiary": "Join as an agency"
     },
     "whatWeDo": {
       "title": "One network, everything for your trip",
@@ -125,7 +126,8 @@
     "cta": {
       "title": "Ready for your next trip?",
       "ctaPrimary": "Explore tours",
-      "ctaSecondary": "Get a trip quote"
+      "ctaSecondary": "Get a trip quote",
+      "ctaTertiary": "Become a partner agency"
     }
   },
   "ecosystem": {

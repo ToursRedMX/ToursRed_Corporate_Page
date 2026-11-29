@@ -4,6 +4,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Search, Calendar, MapPin, Share2, UserPlus, CircleCheck as CheckCircle, Briefcase, TrendingUp, Megaphone, Ticket, ShieldCheck, CircleAlert as AlertCircle } from 'lucide-react';
 import Link from 'next/link';
+import { AGENCY_SIGNUP_URL } from '@/lib/links';
 import Image from 'next/image';
 
 export default async function HowItWorksPage({
@@ -309,9 +310,9 @@ export default async function HowItWorksPage({
               size="lg"
               className="bg-white text-slate-900 hover:bg-gray-100 text-lg px-10 py-6 rounded-full shadow-xl"
             >
-              <Link href={`/${lang}/join-agency`}>
+              <a href={AGENCY_SIGNUP_URL} target="_blank" rel="noopener noreferrer">
                 {dict.howItWorks.forAgencies.cta}
-              </Link>
+              </a>
             </Button>
           </div>
         </div>

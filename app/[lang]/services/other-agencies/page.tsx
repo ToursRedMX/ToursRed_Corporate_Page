@@ -4,6 +4,7 @@ import { getDictionary } from '@/lib/i18n/dictionaries';
 import { Locale } from '@/lib/i18n/config';
 import { Section } from '@/components/Section';
 import Link from 'next/link';
+import { AGENCY_SIGNUP_URL } from '@/lib/links';
 
 export const metadata: Metadata = {
   title: 'Otras Agencias y Viajes Internacionales | ToursRed',
@@ -86,12 +87,14 @@ export default async function OtherAgenciesPage({
             </p>
 
             <div className="text-center">
-              <Link
-                href={`/${lang}/join-agency`}
+              <a
+                href={AGENCY_SIGNUP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-white bg-linear-to-r from-red-600 to-red-700 rounded-full hover:from-red-700 hover:to-red-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
               >
                 {(lang as Locale) === 'es' ? 'Quiero Ser Agencia Aliada' : 'I Want to Be an Allied Agency'}
-              </Link>
+              </a>
             </div>
           </div>
         </div>
@@ -253,12 +256,14 @@ export default async function OtherAgenciesPage({
               : 'Be part of the most innovative agency ecosystem in Mexico'}
           </p>
 
-          <Link
-            href={`/${lang}/join-agency`}
+          <a
+            href={AGENCY_SIGNUP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-10 py-5 text-xl font-semibold text-red-600 bg-white rounded-full hover:bg-red-50 transition-all duration-300 shadow-2xl hover:shadow-3xl transform hover:-translate-y-1"
           >
             {(lang as Locale) === 'es' ? 'Unirme como agencia aliada' : 'Join as an allied agency'}
-          </Link>
+          </a>
         </div>
       </Section>
     </div>

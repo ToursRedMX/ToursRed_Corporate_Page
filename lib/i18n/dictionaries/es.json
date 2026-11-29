@@ -38,7 +38,8 @@
       "title": "Todo para tu viaje en una sola red",
       "subtitle": "Red de Turismo y Agencia de Viajes Digital. Reserva tours de agencias locales de confianza o déjanos armar tu viaje a la medida, nacional o internacional.",
       "ctaPrimary": "Explorar tours",
-      "ctaSecondary": "Cotiza tu viaje"
+      "ctaSecondary": "Cotiza tu viaje",
+      "ctaTertiary": "Únete como agencia"
     },
     "whatWeDo": {
       "title": "Una red, todo para tu viaje",
@@ -125,7 +126,8 @@
     "cta": {
       "title": "¿Listo para tu próximo viaje?",
       "ctaPrimary": "Explorar tours",
-      "ctaSecondary": "Cotiza tu viaje"
+      "ctaSecondary": "Cotiza tu viaje",
+      "ctaTertiary": "Quiero ser agencia aliada"
     }
   },
   "ecosystem": {

@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { AGENCY_SIGNUP_URL } from '@/lib/links';
 import Image from 'next/image';
 import { useState, useEffect, useRef } from 'react';
 import { Menu, X, Globe, ChevronDown, ChevronRight, ExternalLink } from 'lucide-react';
@@ -280,9 +281,9 @@ export function Navbar({ lang, dictionary, transparent = false }: NavbarProps) {
               asChild
               className="bg-red-600 hover:bg-red-700 text-white rounded-full px-6"
             >
-              <Link href={`/${lang}/join-agency`}>
+              <a href={AGENCY_SIGNUP_URL} target="_blank" rel="noopener noreferrer">
                 {dictionary.nav.becomePartner}
-              </Link>
+              </a>
             </Button>
           </div>
 
@@ -404,9 +405,9 @@ export function Navbar({ lang, dictionary, transparent = false }: NavbarProps) {
               asChild
               className="bg-red-600 hover:bg-red-700 text-white w-full"
             >
-              <Link href={`/${lang}/join-agency`}>
+              <a href={AGENCY_SIGNUP_URL} target="_blank" rel="noopener noreferrer">
                 {dictionary.nav.becomePartner}
-              </Link>
+              </a>
             </Button>
           </div>
         </div>

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { ShieldCheck, Headphones, DollarSign, MapPin, Shield, Users, Lightbulb, Building2, Award, CircleCheck as CheckCircle2, FileCheck, Handshake, Lock, Store, Compass, Luggage, Briefcase } from 'lucide-react';
 import Link from 'next/link';
+import { AGENCY_SIGNUP_URL } from '@/lib/links';
 import Image from 'next/image';
 import { EcosystemSection } from '@/components/EcosystemSection';
 
@@ -43,7 +44,7 @@ export default async function HomePage({
           <p className="text-xl md:text-2xl text-gray-200 mb-12 max-w-3xl mx-auto">
             {dict.home.hero.subtitle}
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center items-center">
             <Button
               asChild
               size="lg"
@@ -61,6 +62,15 @@ export default async function HomePage({
               <Link href={`/${lang}/services/traveler-services`}>
                 {dict.home.hero.ctaSecondary}
               </Link>
+            </Button>
+            <Button
+              asChild
+              size="lg"
+              className="bg-transparent text-white hover:bg-white/10 border-2 border-white text-lg px-10 py-6 rounded-full transition-all font-semibold"
+            >
+              <a href={AGENCY_SIGNUP_URL} target="_blank" rel="noopener noreferrer">
+                {dict.home.hero.ctaTertiary}
+              </a>
             </Button>
           </div>
         </div>
@@ -308,9 +318,9 @@ export default async function HomePage({
                 size="lg"
                 className="bg-white text-slate-900 hover:bg-gray-100 text-lg px-10 py-6 rounded-full shadow-xl"
               >
-                <Link href={`/${lang}/join-agency`}>
+                <a href={AGENCY_SIGNUP_URL} target="_blank" rel="noopener noreferrer">
                   {dict.home.forAgencies.cta}
-                </Link>
+                </a>
               </Button>
             </div>
 
@@ -370,7 +380,7 @@ export default async function HomePage({
           <h2 className="text-4xl md:text-5xl font-bold mb-8">
             {dict.home.cta.title}
           </h2>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center items-center">
             <Button
               asChild
               size="lg"
@@ -388,6 +398,15 @@ export default async function HomePage({
               <Link href={`/${lang}/services/traveler-services`}>
                 {dict.home.cta.ctaSecondary}
               </Link>
+            </Button>
+            <Button
+              asChild
+              size="lg"
+              className="bg-transparent text-white hover:bg-white/10 border-2 border-white text-lg px-10 py-6 rounded-full font-semibold"
+            >
+              <a href={AGENCY_SIGNUP_URL} target="_blank" rel="noopener noreferrer">
+                {dict.home.cta.ctaTertiary}
+              </a>
             </Button>
           </div>
         </div>

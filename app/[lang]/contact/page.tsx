@@ -16,7 +16,7 @@ import { Mail, MapPin, Send } from 'lucide-react';
 import { useState } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import { Locale } from '@/lib/i18n/config';
-import Link from 'next/link';
+import { AGENCY_SIGNUP_URL } from '@/lib/links';
 import { useToast } from '@/hooks/use-toast';
 import { FormConsentSection } from '@/components/FormConsentSection';
 import { trackTikTokEvent, trackTikTokIdentify } from '@/components/TikTokPixel';
@@ -425,11 +425,11 @@ export default function ContactPage() {
                   <p className="text-slate-300 mb-6 leading-relaxed">
                     {dict.agency.description}
                   </p>
-                  <Link href={`/${lang}/join-agency`}>
+                  <a href={AGENCY_SIGNUP_URL} target="_blank" rel="noopener noreferrer">
                     <Button className="w-full bg-white text-slate-900 hover:bg-slate-100 font-semibold py-6 text-lg">
                       {dict.agency.button}
                     </Button>
-                  </Link>
+                  </a>
                 </CardContent>
               </Card>
             </div>
