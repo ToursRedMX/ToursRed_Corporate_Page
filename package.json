@@ -48,7 +48,7 @@
     "@tailwindcss/postcss": "^4.3.5",
     "@types/mdx": "^2.0.13",
     "@types/node": "^24.19.4",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
